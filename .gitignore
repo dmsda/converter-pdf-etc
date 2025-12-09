@@ -1,0 +1,21 @@
+# .gitignore
+
+# 1. Python & Backend
+__pycache__/
+*.py[cod]
+venv/
+.env
+backend/storage/   <-- Penting! Jangan upload file user
+backend/venv/
+
+# 2. Node & Frontend
+node_modules/
+dist/
+npm-debug.log
+frontend/node_modules/
+frontend/dist/
+
+# 3. System Files
+.DS_Store
+Thumbs.db
+.vscode/
